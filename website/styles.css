@@ -571,142 +571,6 @@ summary:focus-visible {
   font-size: 0.88rem;
 }
 
-.rover-section {
-  background: #f0f3ee;
-}
-
-.rover-panel {
-  display: grid;
-  min-height: 390px;
-  align-items: center;
-  grid-template-columns: 0.9fr 1.1fr;
-  overflow: hidden;
-  border: 1px solid #dde5e0;
-  border-radius: 1.5rem;
-  background: #fff;
-  box-shadow: var(--shadow);
-}
-
-.rover-visual {
-  position: relative;
-  display: grid;
-  min-height: 390px;
-  place-items: center;
-  overflow: hidden;
-  background:
-    radial-gradient(circle at 50% 42%, rgb(105 222 199 / 24%), transparent 12rem),
-    #132d43;
-}
-
-.rover-sun {
-  position: absolute;
-  top: 3rem;
-  right: 3rem;
-  width: 4rem;
-  height: 4rem;
-  border-radius: 50%;
-  background: var(--orange);
-  box-shadow: 0 0 3rem rgb(255 154 103 / 32%);
-}
-
-.rover-track {
-  position: absolute;
-  width: 17rem;
-  height: 8rem;
-  border: 1px dashed rgb(208 234 224 / 43%);
-  border-radius: 50%;
-  transform: rotate(-16deg);
-}
-
-.rover {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  width: 8.5rem;
-  height: 5rem;
-  place-items: center;
-  border: 2px solid #b9eade;
-  border-radius: 1.7rem 2.3rem 1.3rem 1.3rem;
-  background: linear-gradient(145deg, #9cebd9, #54b9af);
-  box-shadow: 0 1.4rem 2rem rgb(0 0 0 / 25%);
-  transform: rotate(-12deg);
-}
-
-.rover-eye {
-  width: 0.75rem;
-  height: 0.75rem;
-  margin-left: 2rem;
-  border-radius: 50%;
-  background: var(--navy);
-  box-shadow: 0 0 0 0.3rem rgb(16 38 61 / 10%);
-}
-
-.rover-wheel {
-  position: absolute;
-  bottom: -0.55rem;
-  width: 1.5rem;
-  height: 1.5rem;
-  border: 3px solid #d6efe7;
-  border-radius: 50%;
-  background: #233b4d;
-}
-
-.wheel-left {
-  left: 1rem;
-}
-
-.wheel-right {
-  right: 1rem;
-}
-
-.rover-label {
-  position: absolute;
-  padding: 0.38rem 0.7rem;
-  border-radius: 999px;
-  color: var(--navy);
-  background: var(--teal);
-  font-size: 0.67rem;
-  font-weight: 850;
-  letter-spacing: 0.09em;
-}
-
-.label-cloud {
-  top: 20%;
-  left: 18%;
-}
-
-.label-device {
-  right: 16%;
-  bottom: 19%;
-  color: var(--navy);
-  background: #ffd1b6;
-}
-
-.rover-copy {
-  padding: clamp(2rem, 5vw, 4rem);
-}
-
-.rover-copy h2 {
-  max-width: 510px;
-  margin: 0;
-  color: var(--ink);
-  font-size: clamp(2rem, 3.6vw, 3.3rem);
-  letter-spacing: -0.06em;
-  line-height: 1.02;
-}
-
-.rover-copy > p:not(.eyebrow) {
-  color: #5e6f7f;
-}
-
-.rover-status {
-  padding: 0.8rem 1rem;
-  border-left: 3px solid var(--orange);
-  color: #78543e !important;
-  background: #fff6ef;
-  font-size: 0.86rem;
-}
-
 .faq-section {
   background: var(--paper);
 }
@@ -816,13 +680,6 @@ summary:focus-visible {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .rover-panel {
-    grid-template-columns: 1fr;
-  }
-
-  .rover-visual {
-    min-height: 300px;
-  }
 }
 
 @media (max-width: 600px) {
@@ -894,14 +751,6 @@ summary:focus-visible {
 
   .course-card {
     min-height: 190px;
-  }
-
-  .rover-visual {
-    min-height: 260px;
-  }
-
-  .rover-copy {
-    padding: 2rem 1.35rem;
   }
 
   .footer-row,

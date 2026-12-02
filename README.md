@@ -26,15 +26,6 @@ real AWS credentials. Your machine must be able to run the Docker daemon.
 - [SNS notifications](courses/tf100-sns-notifications/README.md)
 - [CloudWatch Logs](courses/tf100-cloudwatch-logs/README.md)
 
-## Local marketing website
-
-```sh
-python3 -m http.server 8000 --bind 127.0.0.1 --directory website
-```
-
-Open <http://127.0.0.1:8000>. The website is a prototype and does not collect
-registration data yet.
-
 ## Safety boundaries
 
 These labs use Floci, a local AWS emulator. Do not provide AWS credentials,
