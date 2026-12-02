@@ -28,6 +28,9 @@ live-session details, and learner support.
 - [Python Lambda](courses/tf100-lambda-python/README.md)
 - [SNS notifications](courses/tf100-sns-notifications/README.md)
 - [CloudWatch Logs](courses/tf100-cloudwatch-logs/README.md)
+- [FinOps: cost-allocation tags module](courses/tf100-finops-tags/README.md)
+- [FinOps: cost anomaly detection](courses/tf100-finops-cost-anomaly/README.md)
+- [FinOps: Bedrock application inference profiles](courses/tf100-finops-bedrock-profiles/README.md)
 
 ## Discord provisioning
 

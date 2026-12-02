@@ -1,0 +1,14 @@
+# Terraform state and local working data
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# Local variable files may contain account-specific values
+*.tfvars
+*.tfvars.json
+
+# CLI/editor noise
+.DS_Store

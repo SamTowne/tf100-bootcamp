@@ -1,0 +1,4 @@
+aws_region   = "us-east-1"
+profile_name = "tf100-finops-team-profile"
+team         = "platform"
+cost_center  = "PL-1234"

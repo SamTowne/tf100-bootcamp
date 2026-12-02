@@ -1,0 +1,6 @@
+aws_region  = "us-east-1"
+bucket_name = "tf100-finops-tags"
+application = "cost-reports"
+environment = "training"
+cost_center = "PL-1234"
+owner       = "platform"

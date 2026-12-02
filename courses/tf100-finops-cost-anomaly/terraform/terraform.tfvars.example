@@ -1,0 +1,5 @@
+aws_region        = "us-east-1"
+topic_name        = "tf100-cost-anomaly-alerts"
+monitor_name      = "tf100-service-monitor"
+subscription_name = "tf100-immediate-anomalies"
+threshold_usd     = 50
