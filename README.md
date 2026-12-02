@@ -13,6 +13,9 @@ The first live walkthrough is **Saturday, December 12, 2026 at 9:00 AM MST**.
 The pilot is free, uses Floci locally, and does not require an AWS account or
 real AWS credentials. Your machine must be able to run the Docker daemon.
 
+Join the [TF100 Discord](https://discord.gg/AQu2vZv9a) for announcements,
+live-session details, and learner support.
+
 ## Course library
 
 - [Static site](courses/tf100-static-site/README.md)
@@ -25,6 +28,11 @@ real AWS credentials. Your machine must be able to run the Docker daemon.
 - [Python Lambda](courses/tf100-lambda-python/README.md)
 - [SNS notifications](courses/tf100-sns-notifications/README.md)
 - [CloudWatch Logs](courses/tf100-cloudwatch-logs/README.md)
+
+## Discord provisioning
+
+The [Discord provisioning guide](discord/README.md) explains how to run the
+idempotent setup script without storing the bot token in the repository.
 
 ## Safety boundaries
 
