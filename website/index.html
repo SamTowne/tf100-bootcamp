@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Hands-on Terraform and cloud learning for people moving from IT support into platform engineering."
+    >
+    <meta name="theme-color" content="#10263d">
+    <title>Learn by Building | Terraform and Cloud Skills</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-row">
+        <a class="wordmark" href="#top" aria-label="Learn by Building home">
+          <span class="wordmark-icon" aria-hidden="true">LB</span>
+          <span>
+            <strong>LEARN BY BUILDING</strong>
+            <small>Terraform · Cloud · Career skills</small>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#path">Learning path</a>
+          <a href="#approach">How it works</a>
+          <a href="#rover">Future lab</a>
+          <a class="nav-cta" href="#pilot">Pilot status</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> Practical tech career learning</p>
+            <h1>Build the skills behind the platforms you use.</h1>
+            <p class="hero-lede">
+              A guided, hands-on path from IT support toward Terraform,
+              infrastructure-as-code, and platform engineering.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#path">Explore the TF100 path</a>
+              <a class="button button-quiet" href="#approach">See how it works</a>
+            </div>
+            <p class="hero-note">
+              Start locally with Floci. No AWS account or cloud bill is needed
+              for the TF100 labs.
+            </p>
+          </div>
+
+          <div class="hero-art" aria-label="Illustration of the learning workflow">
+            <div class="art-label">YOUR BUILD LOOP</div>
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+            <div class="orbit-core">
+              <span>IaC</span>
+              <small>in practice</small>
+            </div>
+            <div class="orbit-tag tag-git">Git</div>
+            <div class="orbit-tag tag-plan">Plan</div>
+            <div class="orbit-tag tag-cloud">Cloud</div>
+            <div class="orbit-tag tag-proof">Proof</div>
+            <p class="art-caption">Learn it. Build it. Verify it. Clean it up.</p>
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <div class="container proof-strip">
+            <div><strong>10</strong><span>focused TF100 courses</span></div>
+            <div><strong>Local</strong><span>Floci-powered practice</span></div>
+            <div><strong>Hands-on</strong><span>tested labs and teardown</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro-section">
+        <div class="container intro-grid">
+          <div>
+            <p class="eyebrow eyebrow-dark">A practical next step</p>
+            <h2>Your support experience is a starting point—not a reset.</h2>
+          </div>
+          <div class="intro-body">
+            <p>
+              Troubleshooting, careful change management, and clear
+              communication matter in platform engineering too. The TF100 path
+              helps you practice the code and infrastructure workflows that
+              build on those strengths.
+            </p>
+            <a class="text-link" href="#path">Find a place to start <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section path-section" id="path">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow eyebrow-dark">The learning path</p>
+              <h2>Ten small steps. Real infrastructure practice.</h2>
+            </div>
+            <p>
+              Each course is a self-contained Markdown lab with explicit
+              commands, expected evidence, Terraform tests, and cleanup.
+            </p>
+          </div>
+
+          <div class="course-grid">
+            <article class="course-card course-featured">
+              <div class="course-topline"><span>01</span><span>Start here</span></div>
+              <h3>Static site with Terraform</h3>
+              <p>Provision an S3 website in Floci, upload content, verify it, and tear it down.</p>
+              <a href="courses/tf100-static-site/README.md">Explore course <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="course-card">
+              <div class="course-topline"><span>02</span><span>Core practice</span></div>
+              <h3>State and drift</h3>
+              <p>Inspect Terraform state, make an out-of-band change, and reconcile drift.</p>
+              <a href="courses/tf100-state-and-drift/README.md">Explore course <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="course-card">
+              <div class="course-topline"><span>03</span><span>Core practice</span></div>
+              <h3>Variables and outputs</h3>
+              <p>Parameterize resources, validate inputs, and expose useful outputs.</p>
+              <a href="courses/tf100-variables-and-outputs/README.md">Explore course <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="course-card">
+              <div class="course-topline"><span>04</span><span>Core practice</span></div>
+              <h3>Module reuse</h3>
+              <p>Encapsulate a bucket in a local module and define a reusable interface.</p>
+              <a href="courses/tf100-module-reuse/README.md">Explore course <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="course-card">
+              <div class="course-topline"><span>05</span><span>Access</span></div>
+              <h3>S3 bucket policies</h3>
+              <p>Read resource-based policy principals, actions, and resource scopes.</p>
+              <a href="courses/tf100-iam-s3-bucket-policies/README.md">Explore course <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="course-card">
+              <div class="course-topline"><span>06</span><span>Access</span></div>
+              <h3>IAM policy basics</h3>
+              <p>Compare least-privilege identity policies with role trust policies.</p>
+              <a href="courses/tf100-iam-policy-basics/README.md">Explore course <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="course-card">
+              <div class="course-topline"><span>07</span><span>AWS services</span></div>
+              <h3>DynamoDB foundations</h3>
+              <p>Create a keyed table, then use the CLI to put, read, and delete an item.</p>
+              <a href="courses/tf100-dynamodb-foundations/README.md">Explore course <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="course-card">
+              <div class="course-topline"><span>08</span><span>AWS services</span></div>
+              <h3>Python Lambda</h3>
+              <p>Package a Python handler, deploy it locally, invoke it, and inspect the response.</p>
+              <a href="courses/tf100-lambda-python/README.md">Explore course <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="course-card">
+              <div class="course-topline"><span>09</span><span>AWS services</span></div>
+              <h3>SNS notifications</h3>
+              <p>Publish to a topic and verify delivery to an SQS subscriber.</p>
+              <a href="courses/tf100-sns-notifications/README.md">Explore course <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="course-card">
+              <div class="course-topline"><span>10</span><span>AWS services</span></div>
+              <h3>CloudWatch Logs</h3>
+              <p>Create log resources, write events, and retrieve filtered results.</p>
+              <a href="courses/tf100-cloudwatch-logs/README.md">Explore course <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+          <p class="course-footnote">
+            TF100 courses use AWS APIs through Floci for local practice. Floci
+            is an emulator, not a complete replacement for production AWS.
+          </p>
+        </div>
+      </section>
+
+      <section class="section approach-section" id="approach">
+        <div class="container">
+          <div class="section-heading section-heading-light">
+            <div>
+              <p class="eyebrow">The learning loop</p>
+              <h2>Practice the whole workflow.</h2>
+            </div>
+            <p>
+              Learn the tools by using them together—not by watching a
+              dashboard tour.
+            </p>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card">
+              <span class="step-number">01</span>
+              <h3>Prepare locally</h3>
+              <p>Use Git, Docker Compose, Terraform, AWS CLI, and Floci with dummy credentials.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-number">02</span>
+              <h3>Plan with intent</h3>
+              <p>Read the configuration, run tests, inspect the plan, and understand the change.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-number">03</span>
+              <h3>Prove the result</h3>
+              <p>Check resources through the AWS CLI and inspect Terraform state.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-number">04</span>
+              <h3>Leave it clean</h3>
+              <p>Destroy the lab resources and verify the local environment is ready for next time.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section rover-section" id="rover">
+        <div class="container rover-panel">
+          <div class="rover-visual" aria-hidden="true">
+            <div class="rover-sun"></div>
+            <div class="rover-track"></div>
+            <div class="rover">
+              <span class="rover-eye"></span>
+              <span class="rover-wheel wheel-left"></span>
+              <span class="rover-wheel wheel-right"></span>
+            </div>
+            <span class="rover-label label-cloud">AWS</span>
+            <span class="rover-label label-device">ROVER</span>
+          </div>
+          <div class="rover-copy">
+            <p class="eyebrow eyebrow-dark">Future lab · in exploration</p>
+            <h2>Make cloud systems tangible.</h2>
+            <p>
+              We are exploring a small, safe rover that connects software,
+              infrastructure, and an AI-powered cloud planner. The model would
+              suggest bounded tasks; local controls would remain responsible
+              for safe movement.
+            </p>
+            <p class="rover-status">
+              This is a product concept, not a product for sale. Hardware,
+              safety, and cloud costs still need validation.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="pilot">
+        <div class="container faq-grid">
+          <div>
+            <p class="eyebrow eyebrow-dark">Good to know</p>
+            <h2>Start with the practical details.</h2>
+            <p class="muted">
+              This site is a local prototype. The company identity and pilot
+              signup are not connected yet.
+            </p>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>Do I need an AWS account?</summary>
+              <p>No. The TF100 labs use Floci locally with dummy credentials. The future rover concept would use real AWS services and may incur costs.</p>
+            </details>
+            <details>
+              <summary>What tools do the courses use?</summary>
+              <p>Git, Terraform, AWS CLI, Docker with Compose, and Floci. Individual courses may list extra requirements such as Python.</p>
+            </details>
+            <details>
+              <summary>Does this guarantee a job or certification?</summary>
+              <p>No. The courses are a prototype learning path. They do not currently provide accredited certification or job placement.</p>
+            </details>
+            <details>
+              <summary>Can I join a learner pilot?</summary>
+              <p>Pilot registration is not live yet. The course material is available to explore; this prototype does not collect personal information.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <a class="footer-mark" href="#top">LEARN BY BUILDING</a>
+        <p>Company name and domain are still being explored.</p>
+        <a href="courses/tf100-static-site/README.md">Course library <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="container footer-bottom">
+        <span>Learning product prototype · December 2026</span>
+        <span>Built for practice, not promises.</span>
+      </div>
+    </footer>
+  </body>
+</html>

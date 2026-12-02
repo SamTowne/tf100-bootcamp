@@ -1,0 +1,4 @@
+bucket_name = "tf100-module-reuse"
+aws_region  = "us-east-1"
+environment = "training"
+team        = "platform"

@@ -1,0 +1,3 @@
+topic_name = "tf100-notifications"
+queue_name = "tf100-notifications-inbox"
+aws_region = "us-east-1"

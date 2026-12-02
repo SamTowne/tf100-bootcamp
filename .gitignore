@@ -1,0 +1,7 @@
+.DS_Store
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+.terraform/

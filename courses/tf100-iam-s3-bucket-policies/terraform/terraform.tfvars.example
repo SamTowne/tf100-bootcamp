@@ -1,0 +1,2 @@
+bucket_name = "tf100-s3-bucket-policy"
+aws_region  = "us-east-1"

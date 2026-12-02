@@ -1,0 +1,4 @@
+bucket_name = "tf100-iam-policy-basics"
+role_name   = "tf100-s3-reader"
+policy_name = "tf100-s3-reader-policy"
+aws_region  = "us-east-1"

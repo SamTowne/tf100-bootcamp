@@ -1,0 +1,3 @@
+bucket_name = "tf100-state-drift"
+aws_region  = "us-east-1"
+environment = "training"
